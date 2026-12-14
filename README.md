@@ -29,3 +29,7 @@ Acted emotion labels are not reliable indicators of a person's internal emotiona
 - Add reproducible preprocessing and speaker-disjoint evaluation.
 - Document per-class precision, recall and confusion matrices.
 - Compare a simple baseline with both CNN models.
+
+## Team and archive provenance
+
+The supplied project report credits Ammar Mohiuddin, Sai Varshith and Vyshnavi as team members. The December 2026 archive review verified that both CNN notebooks and the report match the recovered ZIP byte-for-byte. The notebooks are preserved as historical artifacts; individual contributions and upstream notebook attribution should be established before describing the work on a resume. No new model training or accuracy measurements were performed in this review. The report contains contact details; obtain team permission before further redistribution.
